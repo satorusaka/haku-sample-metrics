@@ -2,18 +2,21 @@
   "formatVersion": 1,
   "id": "example.metrics",
   "title": "Sample storage metrics",
+  "description": "Free space on the volumes a small server on your network lists.",
+  "icon": "hard_drive",
   "repository": "satorusaka/haku-sample-metrics",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "compatibility": {
     "serverMajor": 1
   },
+  "sdk": "0.1.0",
   "widgets": [
     {
-      "path": "storage.widget.json",
-      "sha256": "c631a490e9a19c14973d6d78eea5ed246ab165f866bd53068060bba40802f807"
+      "path": "release/example.metrics.storage.widget.json",
+      "sha256": "7d2969d7fde86f8a345edcb1c14c853df0896364c17e2ce31bd80ce2ddc79481"
     }
   ],
-  "adapter": {
+  "connection": {
     "settings": [
       {
         "key": "address",
@@ -31,8 +34,8 @@
   },
   "runtime": {
     "module": {
-      "path": "runtime.js",
-      "sha256": "990c3aedde0539de6404791b67af9e76008efc7ee627f3fac2dffa38e89e66f5"
+      "path": "release/runtime.js",
+      "sha256": "395e779a5d05ebb645595f07f588e4b419c07300aa1dc4e6967eb8b41c8871e2"
     },
     "refreshSeconds": 15,
     "local": [
