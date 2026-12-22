@@ -2,7 +2,7 @@
 
 This Haku extension bundles a storage metrics widget and [extension code](https://github.com/satorusaka/Haku/blob/main/docs/sdk/runtime-modules.md) that runs on your Haku server. The code reads a JSON endpoint on your network and reports each volume's available space in GiB. The bundled fixture serves sample measurements.
 
-Release 2.0.0 replaces the declarative HTTP JSON connector of releases 1.0.0 and 1.1.0, which Haku no longer accepts. Install 2.0.0 on a Haku server that runs extension code.
+Release 3.0.0 is built with [haku-sdk](https://github.com/satorusaka/Haku/blob/main/docs/sdk/getting-started.md) and needs a current Haku server. Earlier releases can't be installed on one.
 
 ## Try the extension
 
@@ -21,6 +21,18 @@ Change the example IP to an address on your machine. The fixture serves hardcode
 
 ## What the code does
 
-`runtime.js` is plain JavaScript with no imports, so it needs no build step. It reads `{ "volumes": [{ "id", "label", "availableBytes" }] }` every 15 seconds and reports each volume as `sensor.number.v1`. A failed read keeps the last values, which go stale; a volume that disappears reads as unavailable.
+`src/module.ts` reads `{ "volumes": [{ "id", "label", "availableBytes" }] }` every 15 seconds and reports each volume as `sensor.number.v1`. A failed read keeps the last values, which go stale; a volume that disappears reads as unavailable.
+
+## Develop
+
+Needs Node 24. Run `npm install`, then:
+
+| Command | What |
+| --- | --- |
+| `npm run preview` | The widget in a browser, following your edits |
+| `npm run dev -- --settings settings.json` | The code in Haku's sandbox against the fixture, with `address` and `token` in `settings.json` |
+| `npm test` | The code against made-up answers |
+| `npm run build` | Writes `haku-extension.json` and `release/`. Commit both |
+| `npm run verify` | Checks the release. Needs Chrome or Chromium |
 
 See the [releases](https://github.com/satorusaka/haku-sample-metrics/releases) for the version history.
