@@ -7,7 +7,7 @@ export default defineExtension({
   description: 'Free space on the volumes a small server on your network lists.',
   icon: 'hard_drive',
   repository: 'satorusaka/haku-sample-metrics',
-  version: '3.0.0',
+  version: '3.1.0',
   widgets: [widget],
   settings: [
     { key: 'address', label: 'Metrics address', type: 'address', help: 'The JSON endpoint on your network, such as http://192.168.1.20:8780/metrics' },
