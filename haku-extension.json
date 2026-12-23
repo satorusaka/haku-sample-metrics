@@ -5,15 +5,15 @@
   "description": "Free space on the volumes a small server on your network lists.",
   "icon": "hard_drive",
   "repository": "satorusaka/haku-sample-metrics",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "compatibility": {
     "serverMajor": 1
   },
-  "sdk": "0.1.0",
+  "sdk": "0.2.0",
   "widgets": [
     {
       "path": "release/example.metrics.storage.widget.json",
-      "sha256": "7d2969d7fde86f8a345edcb1c14c853df0896364c17e2ce31bd80ce2ddc79481"
+      "sha256": "aa045332788abcab1a1e911d77a52d422d643ec818b74f4dbc2c7272f8990be5"
     }
   ],
   "connection": {
