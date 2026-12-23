@@ -2,7 +2,7 @@
 
 This Haku extension bundles a storage metrics widget and [extension code](https://github.com/satorusaka/Haku/blob/main/docs/sdk/runtime-modules.md) that runs on your Haku server. The code reads a JSON endpoint on your network and reports each volume's available space in GiB. The bundled fixture serves sample measurements.
 
-Release 3.1.0 is built with [haku-sdk](https://github.com/satorusaka/Haku/blob/main/docs/sdk/getting-started.md) and needs Haku 0.1.0 or newer. Earlier releases can’t be installed on it.
+Release 3.2.0 is built with [haku-sdk](https://github.com/satorusaka/Haku/blob/main/docs/sdk/getting-started.md) and needs a Haku version newer than 0.1.0, because it has its own icon. On Haku 0.1.0, use 3.1.0.
 
 ## Try the extension
 
