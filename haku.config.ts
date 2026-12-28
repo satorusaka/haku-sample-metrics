@@ -1,4 +1,5 @@
 import { defineExtension } from 'haku-sdk/extension'
+import complication from './src/complication.ts'
 import widget from './src/widget.ts'
 
 export default defineExtension({
@@ -8,8 +9,10 @@ export default defineExtension({
   icon: 'hard_drive',
   iconFile: 'icon.png',
   repository: 'satorusaka/haku-sample-metrics',
-  version: '3.2.0',
+  version: '3.3.0',
+  haku: '0.3.0',
   widgets: [widget],
+  complications: [complication],
   settings: [
     { key: 'address', label: 'Metrics address', type: 'address', help: 'The JSON endpoint on your network, such as http://192.168.1.20:8780/metrics' },
     { key: 'token', label: 'Token', secret: true, help: 'Sent as a bearer token, only to the metrics address' },
